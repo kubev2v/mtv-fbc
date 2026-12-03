@@ -53,7 +53,7 @@
         },
         {
             "schema": "olm.bundle",
-            "image": "registry.stage.redhat.io/mtv-candidate/mtv-operator-bundle@sha256:5abd79a96a8861e49f29483dce19e76523502308268f44aa1ac6dc14f78642ae"
+            "image": "registry.stage.redhat.io/mtv-candidate/mtv-operator-bundle@sha256:054fb90d0f70ef5b959a786ee9616c11a05caea75012c941593a9aa76b926f35"
         }
     ]
 }
