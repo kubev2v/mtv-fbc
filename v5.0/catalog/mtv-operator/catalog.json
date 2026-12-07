@@ -1420,7 +1420,7 @@
     "schema": "olm.bundle",
     "name": "mtv-operator.v5.1.0",
     "package": "mtv-operator",
-    "image": "registry.stage.redhat.io/mtv-candidate/mtv-operator-bundle@sha256:054fb90d0f70ef5b959a786ee9616c11a05caea75012c941593a9aa76b926f35",
+    "image": "registry.stage.redhat.io/mtv-candidate/mtv-operator-bundle@sha256:02e75094ae77bbd47dc7d4d535c0122764f36e686ccfab9fcf63b77aa714ad27",
     "properties": [
         {
             "type": "olm.gvk",
@@ -1573,8 +1573,8 @@
                     "capabilities": "Seamless Upgrades",
                     "categories": "OpenShift Optional",
                     "certified": "true",
-                    "containerImage": "registry.redhat.io/mtv-candidate/mtv-rhel9-operator@sha256:d41b3a0161420110c4f8fabd1ebb4f0b97ccfc23d641c7da2fc9764f570105fb",
-                    "createdAt": "2026-12-03T05:32:28Z",
+                    "containerImage": "registry.redhat.io/mtv-candidate/mtv-rhel9-operator@sha256:84d1ca3d1739fabbd02c4a77b47f393191a26ed850894f03b799ba4c79f68a99",
+                    "createdAt": "2026-12-04T02:26:52Z",
                     "description": "Facilitates migration of VM workloads to OpenShift Virtualization",
                     "features.operators.openshift.io/cnf": "false",
                     "features.operators.openshift.io/cni": "false",
@@ -1589,7 +1589,7 @@
                     "features.operators.openshift.io/token-auth-gcp": "false",
                     "operatorframework.io/initialization-resource": "{\n  \"apiVersion\": \"forklift.konveyor.io/v1beta1\",\n  \"kind\": \"ForkliftController\",\n  \"metadata\": {\n    \"name\": \"forklift-controller\",\n    \"namespace\": \"openshift-mtv\"\n  },\n  \"spec\": {\n    \"feature_ui_plugin\": \"true\",\n    \"feature_validation\": \"true\",\n    \"feature_volume_populator\": \"true\"\n  }\n}",
                     "operatorframework.io/suggested-namespace": "openshift-mtv",
-                    "operators.openshift.io/must-gather-image": "registry.redhat.io/mtv-candidate/mtv-must-gather-rhel9@sha256:cddf8aace260a90fc56b817c28548118ad53764daee3c6c11958d0612c430c4f",
+                    "operators.openshift.io/must-gather-image": "registry.redhat.io/mtv-candidate/mtv-must-gather-rhel9@sha256:e4646d88e512cbacf2c73a1d63f8fb3f9c005bc12b559cadd3a0ce305f783d71",
                     "operators.openshift.io/valid-subscription": "[\"OpenShift Kubernetes Engine\", \"OpenShift Container Platform\", \"OpenShift Platform Plus\"]",
                     "operators.operatorframework.io/builder": "operator-sdk-v1.36.1-ocp",
                     "operators.operatorframework.io/project_layout": "ansible.sdk.operatorframework.io/v1",
@@ -2744,71 +2744,71 @@
         },
         {
             "name": "api",
-            "image": "registry.redhat.io/mtv-candidate/mtv-api-rhel9@sha256:647fd77ab96090e8d9bf65405f439d38f427f4b1b76c32e9aaffc0a6f087d401"
+            "image": "registry.redhat.io/mtv-candidate/mtv-api-rhel9@sha256:9bd4cbebd977ffbeeecd4d7fca8148a75decafbdddee5f3587291be4d3c01bdb"
         },
         {
             "name": "cli_download",
-            "image": "registry.redhat.io/mtv-candidate/mtv-cli-download-rhel9@sha256:9bc72779ba57c605bca18a76b880315a81006f3364a94af0cdbc35b2caa7377c"
+            "image": "registry.redhat.io/mtv-candidate/mtv-cli-download-rhel9@sha256:67b85c37d8722567ffc27298e6ba4f56775875510a42347e8b57f2e78f68529a"
         },
         {
             "name": "ui_plugin",
-            "image": "registry.redhat.io/mtv-candidate/mtv-console-plugin-rhel9@sha256:1a5d8e6c9316ed9fe480ad04f0aef938a45151b1e3590ed19f64807d9a8d38a3"
+            "image": "registry.redhat.io/mtv-candidate/mtv-console-plugin-rhel9@sha256:9a06191282277fd00969f929cf0cf1d06c693c61490d9c0533b7e7c43f5b9e31"
         },
         {
             "name": "controller",
-            "image": "registry.redhat.io/mtv-candidate/mtv-controller-rhel9@sha256:725f4eec97d91a4d4ac293f22d6f13e1c48ce88b050f1795d6ba781419de871c"
+            "image": "registry.redhat.io/mtv-candidate/mtv-controller-rhel9@sha256:f001058ca920e494232fc1177bdc7311aad1a98d67a00de7acfa52b118985a2d"
         },
         {
             "name": "copy_appliance_template_builder",
-            "image": "registry.redhat.io/mtv-candidate/mtv-copy-appliance-builder-rhel9@sha256:0bc41f3f5ef50dee12e3a28b5a44bb17b6e1a9804ceaa5d89d7271833cef94fc"
+            "image": "registry.redhat.io/mtv-candidate/mtv-copy-appliance-builder-rhel9@sha256:37e66f7f7d7183864467116348af2feda8ce14da07c51e4994fe83dc0406593f"
         },
         {
             "name": "copy_appliance_container",
-            "image": "registry.redhat.io/mtv-candidate/mtv-copy-appliance-nbd-container-rhel9@sha256:beec6479a658901335256d9446df1fcca297f88e00dd44dd5cb943d881d1b40a"
+            "image": "registry.redhat.io/mtv-candidate/mtv-copy-appliance-nbd-container-rhel9@sha256:5b116f9e8789ca46dc895bf4f97d3a6882b0b6a93428e33a7c35d3a09c757fc0"
         },
         {
             "name": "deep-inspection",
-            "image": "registry.redhat.io/mtv-candidate/mtv-deep-inspection-rhel10@sha256:541a0fb5906de0ca51f75eebd973deb50899ab70abffbfa77aae0d1ace651a80"
+            "image": "registry.redhat.io/mtv-candidate/mtv-deep-inspection-rhel10@sha256:7227fc0a337663fa3500f8c8a7aa7f145626c760721a33282b8b640b318c494d"
         },
         {
             "name": "deep-inspection-rhel9",
-            "image": "registry.redhat.io/mtv-candidate/mtv-deep-inspection-rhel9@sha256:96fcde681d9641be2c2676abed6607c4264f331bedbaf65127935a0fb8d60218"
+            "image": "registry.redhat.io/mtv-candidate/mtv-deep-inspection-rhel9@sha256:1327215f11fe37fc2089c4d0d90182a36f88c9a20be187f2a19efd02cc97300f"
         },
         {
             "name": "hyperv_provider_server",
-            "image": "registry.redhat.io/mtv-candidate/mtv-hyperv-provider-server-rhel9@sha256:70ffa1f6419e9fcb07dfe2acf62a81d840c4146bb1f88ab73464534ac8a35683"
+            "image": "registry.redhat.io/mtv-candidate/mtv-hyperv-provider-server-rhel9@sha256:36c0f896dd1700a73ea755aad0c03069b74cb1fa19ddf15be2f3bc39e25de66a"
         },
         {
             "name": "must_gather",
-            "image": "registry.redhat.io/mtv-candidate/mtv-must-gather-rhel9@sha256:cddf8aace260a90fc56b817c28548118ad53764daee3c6c11958d0612c430c4f"
+            "image": "registry.redhat.io/mtv-candidate/mtv-must-gather-rhel9@sha256:e4646d88e512cbacf2c73a1d63f8fb3f9c005bc12b559cadd3a0ce305f783d71"
         },
         {
             "name": "openstack_populator",
-            "image": "registry.redhat.io/mtv-candidate/mtv-openstack-populator-rhel9@sha256:ff7ca7219136657362d270533758903f28fb4d6ff4dc5478df10a6fa5427bc5f"
+            "image": "registry.redhat.io/mtv-candidate/mtv-openstack-populator-rhel9@sha256:a79b83e23140c4b592f40fbc9a1c0ee55ee209526c2abdab4521f51c69bca1b5"
         },
         {
             "name": "ova_provider_server",
-            "image": "registry.redhat.io/mtv-candidate/mtv-ova-provider-server-rhel9@sha256:11bb27588ec4240d884fed83883aaac9a08a946dfcc1584cbada84a33fcfb5a5"
+            "image": "registry.redhat.io/mtv-candidate/mtv-ova-provider-server-rhel9@sha256:d823109a3ad80825a3d320abd57bc2821aaf09d0203148a7b5db0f91817310f3"
         },
         {
             "name": "ova_proxy",
-            "image": "registry.redhat.io/mtv-candidate/mtv-ova-proxy-rhel9@sha256:b9a246686adebbc80d401e87b08261273174bfc7aa86069f7fb672c680260202"
+            "image": "registry.redhat.io/mtv-candidate/mtv-ova-proxy-rhel9@sha256:d8a2302fee9981e99551fcf2e1262ddedc13b0fc9a0f3bcb39b6bf482fe59ce1"
         },
         {
             "name": "populator_controller",
-            "image": "registry.redhat.io/mtv-candidate/mtv-populator-controller-rhel9@sha256:6170139ab6674e4710ce9ba3496d3263e919e7e7210871d657be8286c9db407e"
+            "image": "registry.redhat.io/mtv-candidate/mtv-populator-controller-rhel9@sha256:c7ac371fbbb302c770921326889cee7c157b4fb4f618291f2e4423890b3d92eb"
         },
         {
             "name": "forklift-operator",
-            "image": "registry.redhat.io/mtv-candidate/mtv-rhel9-operator@sha256:d41b3a0161420110c4f8fabd1ebb4f0b97ccfc23d641c7da2fc9764f570105fb"
+            "image": "registry.redhat.io/mtv-candidate/mtv-rhel9-operator@sha256:84d1ca3d1739fabbd02c4a77b47f393191a26ed850894f03b799ba4c79f68a99"
         },
         {
             "name": "rhv_populator",
-            "image": "registry.redhat.io/mtv-candidate/mtv-rhv-populator-rhel8@sha256:53e900e4e2f9f5d961c089e3b019def073e00ce51d261f69b1ec699b79e6e5d3"
+            "image": "registry.redhat.io/mtv-candidate/mtv-rhv-populator-rhel8@sha256:c23f3e7c191dab06d5258cbac744b8bbbdf72c738b651a43bef079940e321168"
         },
         {
             "name": "validation",
-            "image": "registry.redhat.io/mtv-candidate/mtv-validation-rhel9@sha256:f5d50956a87bec616832debff4e782ddff1a2e5140491b4f7f368c7e99a31623"
+            "image": "registry.redhat.io/mtv-candidate/mtv-validation-rhel9@sha256:861cb61431fd4c92993995ac8e70fa526f35fca99773c24af909fb984a257e7f"
         },
         {
             "name": "virt_v2v",
@@ -2816,15 +2816,15 @@
         },
         {
             "name": "virt_v2v_rhel9",
-            "image": "registry.redhat.io/mtv-candidate/mtv-virt-v2v-rhel9@sha256:f475a95bf3a9a067defb983f8394214d93c6f5a78d44f7b1e1459f0f9b6537a7"
+            "image": "registry.redhat.io/mtv-candidate/mtv-virt-v2v-rhel9@sha256:f708cf1c35ef138cf0ec89b63a3b063efe1fa03a0be6a930817c39b00cabce29"
         },
         {
             "name": "vsphere_copy_offload_populator",
-            "image": "registry.redhat.io/mtv-candidate/mtv-vsphere-copy-offload-populator-rhel9@sha256:8018c6479322239cd19cc41f0e85c96cd805794371ea7a2d133d1dcc7094e0fe"
+            "image": "registry.redhat.io/mtv-candidate/mtv-vsphere-copy-offload-populator-rhel9@sha256:625f9dbc112ab6dc74dcd9286372e444c36cb3b3ed19624ef4f6b00cc58eb688"
         },
         {
             "name": "",
-            "image": "registry.stage.redhat.io/mtv-candidate/mtv-operator-bundle@sha256:054fb90d0f70ef5b959a786ee9616c11a05caea75012c941593a9aa76b926f35"
+            "image": "registry.stage.redhat.io/mtv-candidate/mtv-operator-bundle@sha256:02e75094ae77bbd47dc7d4d535c0122764f36e686ccfab9fcf63b77aa714ad27"
         }
     ]
 }
