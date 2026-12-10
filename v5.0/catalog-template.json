@@ -32,7 +32,7 @@
         },
         {
             "schema": "olm.bundle",
-            "image": "registry.stage.redhat.io/migration-toolkit-virtualization/mtv-operator-bundle@sha256:d4be6eb5e934660cd0529f66e210854b6f99165c284dcc658907cd2813cc4830"
+            "image": "registry.stage.redhat.io/migration-toolkit-virtualization/mtv-operator-bundle@sha256:013130adfdc41f30ff9e573c25fb88150d57fc7f71383b382c6e86f24cb5262b"
         }
     ]
 }
