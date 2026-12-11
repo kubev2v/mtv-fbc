@@ -9,6 +9,7 @@ spec:
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-9/forklift-controller-2-9
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-10/forklift-controller-2-10
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-11/forklift-controller-2-11
+        - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-5-0/forklift-controller-5-0
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-dev-preview/forklift-controller-dev-preview
       source: registry.redhat.io/migration-toolkit-virtualization/mtv-controller-rhel9
     - mirrors:
@@ -16,6 +17,7 @@ spec:
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-9/forklift-api-2-9
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-10/forklift-api-2-10
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-11/forklift-api-2-11
+        - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-5-0/forklift-api-5-0
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-dev-preview/forklift-api-dev-preview
       source: registry.redhat.io/migration-toolkit-virtualization/mtv-api-rhel9
     - mirrors:
@@ -23,6 +25,7 @@ spec:
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-9/forklift-must-gather-2-9
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-10/forklift-must-gather-2-10
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-11/forklift-must-gather-2-11
+        - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-5-0/forklift-must-gather-5-0
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-dev-preview/forklift-must-gather-dev-preview
       source: registry.redhat.io/migration-toolkit-virtualization/mtv-must-gather-rhel8
     - mirrors:
@@ -30,6 +33,7 @@ spec:
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-9/forklift-console-plugin-2-9
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-10/forklift-console-plugin-2-10
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-11/forklift-console-plugin-2-11
+        - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-5-0/forklift-console-plugin-5-0
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-dev-preview/forklift-console-plugin-dev-preview
       source: registry.redhat.io/migration-toolkit-virtualization/mtv-console-plugin-rhel9
     - mirrors:
@@ -37,6 +41,7 @@ spec:
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-9/validation-2-9
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-10/validation-2-10
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-11/validation-2-11
+        - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-5-0/validation-5-0
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-dev-preview/validation-dev-preview
       source: registry.redhat.io/migration-toolkit-virtualization/mtv-validation-rhel9
     - mirrors:
@@ -48,12 +53,14 @@ spec:
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-9/virt-v2v-rhel9-2-9
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-10/virt-v2v-rhel9-2-10
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-11/virt-v2v-rhel9-2-11
+        - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-5-0/virt-v2v-rhel9-5-0
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-dev-preview/virt-v2v-rhel9-dev-preview
       source: registry.redhat.io/migration-toolkit-virtualization/mtv-virt-v2v-rhel9
     - mirrors:
         - registry.stage.redhat.io/migration-toolkit-virtualization/mtv-virt-v2v-rhel10
         - quay.io/redhat-user-workloads/rh-mtv-btrfs-tenant/forklift-operator-int-2-10/virt-v2v-int-2-10
         - quay.io/redhat-user-workloads/rh-mtv-btrfs-tenant/forklift-operator-int-2-11/virt-v2v-int-2-11
+        - quay.io/redhat-user-workloads/rh-mtv-btrfs-tenant/forklift-operator-int-5-0/virt-v2v-int-5-0
         - quay.io/redhat-user-workloads/rh-mtv-btrfs-tenant/forklift-operator-int-dev-preview/virt-v2v-int-dev-preview
       source: registry.redhat.io/migration-toolkit-virtualization/mtv-virt-v2v-rhel10
     - mirrors:
@@ -61,6 +68,7 @@ spec:
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-9/populator-controller-2-9
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-10/populator-controller-2-10
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-11/populator-controller-2-11
+        - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-5-0/populator-controller-5-0
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-dev-preview/populator-controller-dev-preview
       source: registry.redhat.io/migration-toolkit-virtualization/mtv-populator-controller-rhel9
     - mirrors:
@@ -68,6 +76,7 @@ spec:
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-9/ovirt-populator-2-9
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-10/ovirt-populator-2-10
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-11/ovirt-populator-2-11
+        - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-5-0/ovirt-populator-5-0
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-dev-preview/ovirt-populator-dev-preview
       source: registry.redhat.io/migration-toolkit-virtualization/mtv-rhv-populator-rhel8
     - mirrors:
@@ -75,13 +84,20 @@ spec:
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-9/openstack-populator-2-9
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-10/openstack-populator-2-10
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-11/openstack-populator-2-11
+        - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-5-0/openstack-populator-5-0
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-dev-preview/openstack-populator-dev-preview
       source: registry.redhat.io/migration-toolkit-virtualization/mtv-openstack-populator-rhel9
+    - mirrors:
+        - registry.stage.redhat.io/migration-toolkit-virtualization/mtv-nutanix-nfs-populator-rhel9
+        - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-5-0/nutanix-nfs-populator-5-0
+        - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-dev-preview/nutanix-nfs-populator-dev-preview
+      source: registry.redhat.io/migration-toolkit-virtualization/mtv-nutanix-nfs-populator-rhel9
     - mirrors:
         - registry.stage.redhat.io/migration-toolkit-virtualization/mtv-ova-provider-server-rhel9
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-9/ova-provider-server-2-9
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-10/ova-provider-server-2-10
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-11/ova-provider-server-2-11
+        - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-5-0/ova-provider-server-5-0
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-dev-preview/ova-provider-server-dev-preview
       source: registry.redhat.io/migration-toolkit-virtualization/mtv-ova-provider-server-rhel9
     - mirrors:
@@ -96,6 +112,7 @@ spec:
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-9/forklift-operator-2-9
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-10/forklift-operator-2-10
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-11/forklift-operator-2-11
+        - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-5-0/forklift-operator-5-0
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-dev-preview/forklift-operator-dev-preview
       source: registry.redhat.io/migration-toolkit-virtualization/mtv-rhel9-operator
     - mirrors:
@@ -103,38 +120,47 @@ spec:
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-9/forklift-operator-bundle-2-9
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-10/forklift-operator-bundle-2-10
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-11/forklift-operator-bundle-2-11
+        - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-5-0/forklift-operator-bundle-5-0
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-dev-preview/forklift-operator-bundle-dev-preview
       source: registry.redhat.io/migration-toolkit-virtualization/mtv-operator-bundle
     - mirrors:
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-12/vsphere-copy-offload-populator-2-12
+        - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-5-0/vsphere-copy-offload-populator-5-0
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-dev-preview/vsphere-copy-offload-populator-dev-preview
       source: registry.redhat.io/migration-toolkit-virtualization/mtv-vsphere-copy-offload-populator-rhel9
     - mirrors:
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-12/forklift-ova-proxy-2-12
+        - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-5-0/forklift-ova-proxy-5-0
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-dev-preview/forklift-ova-proxy-dev-preview
       source: registry.redhat.io/migration-toolkit-virtualization/mtv-ova-proxy-rhel9
     - mirrors:
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-12/forklift-cli-download-2-12
+        - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-5-0/forklift-cli-download-5-0
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-dev-preview/forklift-cli-download-dev-preview
       source: registry.redhat.io/migration-toolkit-virtualization/mtv-cli-download-rhel9
     - mirrors:
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-12/deep-inspection-2-12
+        - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-5-0/deep-inspection-5-0
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-dev-preview/deep-inspection-dev-preview
       source: registry.redhat.io/migration-toolkit-virtualization/mtv-deep-inspection-rhel10
     - mirrors:
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-12/deep-inspection-rhel9-2-12
+        - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-5-0/deep-inspection-rhel9-5-0
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-dev-preview/deep-inspection-rhel9-dev-preview
       source: registry.redhat.io/migration-toolkit-virtualization/mtv-deep-inspection-rhel9
     - mirrors:
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-12/hyperv-provider-server-2-12
+        - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-5-0/hyperv-provider-server-5-0
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-dev-preview/hyperv-provider-server-dev-preview
       source: registry.redhat.io/migration-toolkit-virtualization/mtv-hyperv-provider-server-rhel9
     - mirrors:
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-12/copy-appliance-builder-2-12
+        - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-5-0/copy-appliance-builder-5-0
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-dev-preview/copy-appliance-builder-dev-preview
       source: registry.redhat.io/migration-toolkit-virtualization/mtv-copy-appliance-builder-rhel9
     - mirrors:
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-12/copy-appliance-nbd-container-2-12
+        - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-5-0/copy-appliance-nbd-container-5-0
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-dev-preview/copy-appliance-nbd-container-dev-preview
       source: registry.redhat.io/migration-toolkit-virtualization/mtv-copy-appliance-nbd-container-rhel10
     - mirrors:
@@ -142,6 +168,7 @@ spec:
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-9/forklift-controller-2-9
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-10/forklift-controller-2-10
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-11/forklift-controller-2-11
+        - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-5-0/forklift-controller-5-0
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-dev-preview/forklift-controller-dev-preview
       source: registry.redhat.io/mtv-candidate/mtv-controller-rhel9
     - mirrors:
@@ -149,6 +176,7 @@ spec:
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-9/forklift-api-2-9
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-10/forklift-api-2-10
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-11/forklift-api-2-11
+        - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-5-0/forklift-api-5-0
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-dev-preview/forklift-api-dev-preview
       source: registry.redhat.io/mtv-candidate/mtv-api-rhel9
     - mirrors:
@@ -156,6 +184,7 @@ spec:
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-9/forklift-must-gather-2-9
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-10/forklift-must-gather-2-10
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-11/forklift-must-gather-2-11
+        - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-5-0/forklift-must-gather-5-0
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-dev-preview/forklift-must-gather-dev-preview
       source: registry.redhat.io/mtv-candidate/mtv-must-gather-rhel8
     - mirrors:
@@ -163,6 +192,7 @@ spec:
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-9/forklift-console-plugin-2-9
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-10/forklift-console-plugin-2-10
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-11/forklift-console-plugin-2-11
+        - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-5-0/forklift-console-plugin-5-0
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-dev-preview/forklift-console-plugin-dev-preview
       source: registry.redhat.io/mtv-candidate/mtv-console-plugin-rhel9
     - mirrors:
@@ -170,6 +200,7 @@ spec:
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-9/validation-2-9
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-10/validation-2-10
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-11/validation-2-11
+        - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-5-0/validation-5-0
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-dev-preview/validation-dev-preview
       source: registry.redhat.io/mtv-candidate/mtv-validation-rhel9
     - mirrors:
@@ -184,6 +215,7 @@ spec:
         - quay.io/redhat-user-workloads/rh-mtv-btrfs-tenant/forklift-operator-int-2-9/virt-v2v-int-2-9
         - quay.io/redhat-user-workloads/rh-mtv-btrfs-tenant/forklift-operator-int-2-10/virt-v2v-int-2-10
         - quay.io/redhat-user-workloads/rh-mtv-btrfs-tenant/forklift-operator-int-2-11/virt-v2v-int-2-11
+        - quay.io/redhat-user-workloads/rh-mtv-btrfs-tenant/forklift-operator-int-5-0/virt-v2v-int-5-0
         - quay.io/redhat-user-workloads/rh-mtv-btrfs-tenant/forklift-operator-int-dev-preview/virt-v2v-int-dev-preview
       source: registry.redhat.io/mtv-candidate/mtv-virt-v2v-rhel10
     - mirrors:
@@ -191,6 +223,7 @@ spec:
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-9/populator-controller-2-9
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-10/populator-controller-2-10
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-11/populator-controller-2-11
+        - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-5-0/populator-controller-5-0
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-dev-preview/populator-controller-dev-preview
       source: registry.redhat.io/mtv-candidate/mtv-populator-controller-rhel9
     - mirrors:
@@ -198,6 +231,7 @@ spec:
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-9/ovirt-populator-2-9
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-10/ovirt-populator-2-10
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-11/ovirt-populator-2-11
+        - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-5-0/ovirt-populator-5-0
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-dev-preview/ovirt-populator-dev-preview
       source: registry.redhat.io/mtv-candidate/mtv-rhv-populator-rhel8
     - mirrors:
@@ -205,13 +239,20 @@ spec:
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-9/openstack-populator-2-9
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-10/openstack-populator-2-10
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-11/openstack-populator-2-11
+        - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-5-0/openstack-populator-5-0
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-dev-preview/openstack-populator-dev-preview
       source: registry.redhat.io/mtv-candidate/mtv-openstack-populator-rhel9
+    - mirrors:
+        - registry.stage.redhat.io/mtv-candidate/mtv-nutanix-nfs-populator-rhel9
+        - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-5-0/nutanix-nfs-populator-5-0
+        - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-dev-preview/nutanix-nfs-populator-dev-preview
+      source: registry.redhat.io/mtv-candidate/mtv-nutanix-nfs-populator-rhel9
     - mirrors:
         - registry.stage.redhat.io/mtv-candidate/mtv-ova-provider-server-rhel9
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-9/ova-provider-server-2-9
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-10/ova-provider-server-2-10
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-11/ova-provider-server-2-11
+        - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-5-0/ova-provider-server-5-0
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-dev-preview/ova-provider-server-dev-preview
       source: registry.redhat.io/mtv-candidate/mtv-ova-provider-server-rhel9
     - mirrors:
@@ -226,6 +267,7 @@ spec:
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-9/forklift-operator-2-9
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-10/forklift-operator-2-10
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-11/forklift-operator-2-11
+        - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-5-0/forklift-operator-5-0
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-dev-preview/forklift-operator-dev-preview
       source: registry.redhat.io/mtv-candidate/mtv-rhel9-operator
     - mirrors:
@@ -233,6 +275,7 @@ spec:
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-9/forklift-operator-bundle-2-9
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-10/forklift-operator-bundle-2-10
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-11/forklift-operator-bundle-2-11
+        - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-5-0/forklift-operator-bundle-5-0
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-dev-preview/forklift-operator-bundle-dev-preview
       source: registry.redhat.io/mtv-candidate/mtv-operator-bundle
 
@@ -240,30 +283,35 @@ spec:
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-9/forklift-controller-2-9
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-10/forklift-controller-2-10
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-11/forklift-controller-2-11
+        - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-5-0/forklift-controller-5-0
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-dev-preview/forklift-controller-dev-preview
       source: registry.stage.redhat.io/migration-toolkit-virtualization/mtv-controller-rhel9
     - mirrors:
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-9/forklift-api-2-9
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-10/forklift-api-2-10
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-11/forklift-api-2-11
+        - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-5-0/forklift-api-5-0
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-dev-preview/forklift-api-dev-preview
       source: registry.stage.redhat.io/migration-toolkit-virtualization/mtv-api-rhel9
     - mirrors:
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-9/forklift-must-gather-2-9
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-10/forklift-must-gather-2-10
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-11/forklift-must-gather-2-11
+        - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-5-0/forklift-must-gather-5-0
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-dev-preview/forklift-must-gather-dev-preview
       source: registry.stage.redhat.io/migration-toolkit-virtualization/mtv-must-gather-rhel8
     - mirrors:
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-9/forklift-console-plugin-2-9
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-10/forklift-console-plugin-2-10
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-11/forklift-console-plugin-2-11
+        - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-5-0/forklift-console-plugin-5-0
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-dev-preview/forklift-console-plugin-dev-preview
       source: registry.stage.redhat.io/migration-toolkit-virtualization/mtv-console-plugin-rhel9
     - mirrors:
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-9/validation-2-9
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-10/validation-2-10
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-11/validation-2-11
+        - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-5-0/validation-5-0
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-dev-preview/validation-dev-preview
       source: registry.stage.redhat.io/migration-toolkit-virtualization/mtv-validation-rhel9
     - mirrors:
@@ -276,30 +324,39 @@ spec:
         - quay.io/redhat-user-workloads/rh-mtv-btrfs-tenant/forklift-operator-int-2-9/virt-v2v-int-2-9
         - quay.io/redhat-user-workloads/rh-mtv-btrfs-tenant/forklift-operator-int-2-10/virt-v2v-int-2-10
         - quay.io/redhat-user-workloads/rh-mtv-btrfs-tenant/forklift-operator-int-2-11/virt-v2v-int-2-11
+        - quay.io/redhat-user-workloads/rh-mtv-btrfs-tenant/forklift-operator-int-5-0/virt-v2v-int-5-0
         - quay.io/redhat-user-workloads/rh-mtv-btrfs-tenant/forklift-operator-int-dev-preview/virt-v2v-int-dev-preview
       source: registry.stage.redhat.io/migration-toolkit-virtualization/mtv-virt-v2v-rhel10
     - mirrors:
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-9/populator-controller-2-9
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-10/populator-controller-2-10
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-11/populator-controller-2-11
+        - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-5-0/populator-controller-5-0
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-dev-preview/populator-controller-dev-preview
       source: registry.stage.redhat.io/migration-toolkit-virtualization/mtv-populator-controller-rhel9
     - mirrors:
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-9/ovirt-populator-2-9
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-10/ovirt-populator-2-10
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-11/ovirt-populator-2-11
+        - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-5-0/ovirt-populator-5-0
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-dev-preview/ovirt-populator-dev-preview
       source: registry.stage.redhat.io/migration-toolkit-virtualization/mtv-rhv-populator-rhel8
     - mirrors:
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-9/openstack-populator-2-9
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-10/openstack-populator-2-10
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-11/openstack-populator-2-11
+        - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-5-0/openstack-populator-5-0
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-dev-preview/openstack-populator-dev-preview
       source: registry.stage.redhat.io/migration-toolkit-virtualization/mtv-openstack-populator-rhel9
+    - mirrors:
+        - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-5-0/nutanix-nfs-populator-5-0
+        - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-dev-preview/nutanix-nfs-populator-dev-preview
+      source: registry.stage.redhat.io/migration-toolkit-virtualization/mtv-nutanix-nfs-populator-rhel9
     - mirrors:
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-9/ova-provider-server-2-9
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-10/ova-provider-server-2-10
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-11/ova-provider-server-2-11
+        - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-5-0/ova-provider-server-5-0
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-dev-preview/ova-provider-server-dev-preview
       source: registry.stage.redhat.io/migration-toolkit-virtualization/mtv-ova-provider-server-rhel9
     - mirrors:
@@ -312,42 +369,49 @@ spec:
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-9/forklift-operator-2-9
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-10/forklift-operator-2-10
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-11/forklift-operator-2-11
+        - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-5-0/forklift-operator-5-0
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-dev-preview/forklift-operator-dev-preview
       source: registry.stage.redhat.io/migration-toolkit-virtualization/mtv-rhel9-operator
     - mirrors:
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-9/forklift-operator-bundle-2-9
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-10/forklift-operator-bundle-2-10
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-11/forklift-operator-bundle-2-11
+        - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-5-0/forklift-operator-bundle-5-0
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-dev-preview/forklift-operator-bundle-dev-preview
       source: registry.stage.redhat.io/migration-toolkit-virtualization/mtv-operator-bundle
     - mirrors:
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-9/forklift-controller-2-9
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-10/forklift-controller-2-10
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-11/forklift-controller-2-11
+        - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-5-0/forklift-controller-5-0
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-dev-preview/forklift-controller-dev-preview
       source: registry.stage.redhat.io/mtv-candidate/mtv-controller-rhel9
     - mirrors:
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-9/forklift-api-2-9
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-10/forklift-api-2-10
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-11/forklift-api-2-11
+        - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-5-0/forklift-api-5-0
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-dev-preview/forklift-api-dev-preview
       source: registry.stage.redhat.io/mtv-candidate/mtv-api-rhel9
     - mirrors:
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-9/forklift-must-gather-2-9
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-10/forklift-must-gather-2-10
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-11/forklift-must-gather-2-11
+        - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-5-0/forklift-must-gather-5-0
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-dev-preview/forklift-must-gather-dev-preview
       source: registry.stage.redhat.io/mtv-candidate/mtv-must-gather-rhel8
     - mirrors:
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-9/forklift-console-plugin-2-9
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-10/forklift-console-plugin-2-10
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-11/forklift-console-plugin-2-11
+        - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-5-0/forklift-console-plugin-5-0
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-dev-preview/forklift-console-plugin-dev-preview
       source: registry.stage.redhat.io/mtv-candidate/mtv-console-plugin-rhel9
     - mirrors:
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-9/validation-2-9
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-10/validation-2-10
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-11/validation-2-11
+        - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-5-0/validation-5-0
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-dev-preview/validation-dev-preview
       source: registry.stage.redhat.io/mtv-candidate/mtv-validation-rhel9
     - mirrors:
@@ -360,30 +424,39 @@ spec:
         - quay.io/redhat-user-workloads/rh-mtv-btrfs-tenant/forklift-operator-int-2-9/virt-v2v-int-2-9
         - quay.io/redhat-user-workloads/rh-mtv-btrfs-tenant/forklift-operator-int-2-10/virt-v2v-int-2-10
         - quay.io/redhat-user-workloads/rh-mtv-btrfs-tenant/forklift-operator-int-2-11/virt-v2v-int-2-11
+        - quay.io/redhat-user-workloads/rh-mtv-btrfs-tenant/forklift-operator-int-5-0/virt-v2v-int-5-0
         - quay.io/redhat-user-workloads/rh-mtv-btrfs-tenant/forklift-operator-int-dev-preview/virt-v2v-int-dev-preview
       source: registry.stage.redhat.io/mtv-candidate/mtv-virt-v2v-rhel10
     - mirrors:
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-9/populator-controller-2-9
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-10/populator-controller-2-10
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-11/populator-controller-2-11
+        - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-5-0/populator-controller-5-0
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-dev-preview/populator-controller-dev-preview
       source: registry.stage.redhat.io/mtv-candidate/mtv-populator-controller-rhel9
     - mirrors:
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-9/ovirt-populator-2-9
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-10/ovirt-populator-2-10
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-11/ovirt-populator-2-11
+        - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-5-0/ovirt-populator-5-0
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-dev-preview/ovirt-populator-dev-preview
       source: registry.stage.redhat.io/mtv-candidate/mtv-rhv-populator-rhel8
     - mirrors:
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-9/openstack-populator-2-9
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-10/openstack-populator-2-10
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-11/openstack-populator-2-11
+        - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-5-0/openstack-populator-5-0
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-dev-preview/openstack-populator-dev-preview
       source: registry.stage.redhat.io/mtv-candidate/mtv-openstack-populator-rhel9
+    - mirrors:
+        - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-5-0/nutanix-nfs-populator-5-0
+        - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-dev-preview/nutanix-nfs-populator-dev-preview
+      source: registry.stage.redhat.io/mtv-candidate/mtv-nutanix-nfs-populator-rhel9
     - mirrors:
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-9/ova-provider-server-2-9
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-10/ova-provider-server-2-10
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-11/ova-provider-server-2-11
+        - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-5-0/ova-provider-server-5-0
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-dev-preview/ova-provider-server-dev-preview
       source: registry.stage.redhat.io/mtv-candidate/mtv-ova-provider-server-rhel9
     - mirrors:
@@ -394,45 +467,55 @@ spec:
       source: registry.stage.redhat.io/mtv-candidate/mtv-vsphere-xcopy-volume-populator-rhel9
     - mirrors:
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-12/vsphere-copy-offload-populator-2-12
+        - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-5-0/vsphere-copy-offload-populator-5-0
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-dev-preview/vsphere-copy-offload-populator-dev-preview
       source: registry.stage.redhat.io/mtv-candidate/mtv-vsphere-copy-offload-populator-rhel9
     - mirrors:
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-12/forklift-ova-proxy-2-12
+        - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-5-0/forklift-ova-proxy-5-0
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-dev-preview/forklift-ova-proxy-dev-preview
       source: registry.stage.redhat.io/mtv-candidate/mtv-ova-proxy-rhel9
     - mirrors:
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-12/forklift-cli-download-2-12
+        - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-5-0/forklift-cli-download-5-0
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-dev-preview/forklift-cli-download-dev-preview
       source: registry.stage.redhat.io/mtv-candidate/mtv-cli-download-rhel9
     - mirrors:
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-12/deep-inspection-2-12
+        - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-5-0/deep-inspection-5-0
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-dev-preview/deep-inspection-dev-preview
       source: registry.stage.redhat.io/mtv-candidate/mtv-deep-inspection-rhel10
     - mirrors:
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-12/deep-inspection-rhel9-2-12
+        - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-5-0/deep-inspection-rhel9-5-0
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-dev-preview/deep-inspection-rhel9-dev-preview
       source: registry.stage.redhat.io/mtv-candidate/mtv-deep-inspection-rhel9
     - mirrors:
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-12/hyperv-provider-server-2-12
+        - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-5-0/hyperv-provider-server-5-0
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-dev-preview/hyperv-provider-server-dev-preview
       source: registry.stage.redhat.io/mtv-candidate/mtv-hyperv-provider-server-rhel9
     - mirrors:
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-12/copy-appliance-builder-2-12
+        - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-5-0/copy-appliance-builder-5-0
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-dev-preview/copy-appliance-builder-dev-preview
       source: registry.stage.redhat.io/mtv-candidate/mtv-copy-appliance-builder-rhel9
     - mirrors:
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-12/copy-appliance-nbd-container-2-12
+        - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-5-0/copy-appliance-nbd-container-5-0
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-dev-preview/copy-appliance-nbd-container-dev-preview
       source: registry.stage.redhat.io/mtv-candidate/mtv-copy-appliance-nbd-container-rhel10
     - mirrors:
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-9/forklift-operator-2-9
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-10/forklift-operator-2-10
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-11/forklift-operator-2-11
+        - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-5-0/forklift-operator-5-0
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-dev-preview/forklift-operator-dev-preview
       source: registry.stage.redhat.io/mtv-candidate/mtv-rhel9-operator
     - mirrors:
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-9/forklift-operator-bundle-2-9
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-10/forklift-operator-bundle-2-10
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-11/forklift-operator-bundle-2-11
+        - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-5-0/forklift-operator-bundle-5-0
         - quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-dev-preview/forklift-operator-bundle-dev-preview
       source: registry.stage.redhat.io/mtv-candidate/mtv-operator-bundle
