@@ -278,7 +278,7 @@
         },
         {
             "schema": "olm.bundle",
-            "image": "quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-11/forklift-operator-bundle-2-11@sha256:71caedbbd7855ee501a7cfc24f68f9e45f5f195742d60e139a4b1b29c8697ca6"
+            "image": "registry.stage.redhat.io/migration-toolkit-virtualization/mtv-operator-bundle@sha256:95cdc584ab080582e22860876848c36417da94f466b9a919852287ce5f593229"
         }
     ]
 }

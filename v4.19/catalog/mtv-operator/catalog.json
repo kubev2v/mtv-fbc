@@ -20556,7 +20556,7 @@
     "schema": "olm.bundle",
     "name": "mtv-operator.v2.11.9",
     "package": "mtv-operator",
-    "image": "quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-11/forklift-operator-bundle-2-11@sha256:71caedbbd7855ee501a7cfc24f68f9e45f5f195742d60e139a4b1b29c8697ca6",
+    "image": "registry.stage.redhat.io/migration-toolkit-virtualization/mtv-operator-bundle@sha256:95cdc584ab080582e22860876848c36417da94f466b9a919852287ce5f593229",
     "properties": [
         {
             "type": "olm.gvk",
@@ -20677,8 +20677,8 @@
                     "capabilities": "Seamless Upgrades",
                     "categories": "OpenShift Optional",
                     "certified": "true",
-                    "containerImage": "registry.redhat.io/migration-toolkit-virtualization/mtv-rhel9-operator@sha256:996864557bd49afdb142346908be306efba0960f18d79e5869c1c7dc4f9bd4a4",
-                    "createdAt": "2026-12-16T10:53:54Z",
+                    "containerImage": "registry.redhat.io/migration-toolkit-virtualization/mtv-rhel9-operator@sha256:bba408919d0f0bd69b329c09296e40ba0f6ec3396ce954356edc21400c8857d5",
+                    "createdAt": "2026-12-17T11:34:00Z",
                     "description": "Facilitates migration of VM workloads to OpenShift Virtualization",
                     "features.operators.openshift.io/cnf": "false",
                     "features.operators.openshift.io/cni": "false",
@@ -21673,12 +21673,8 @@
     ],
     "relatedImages": [
         {
-            "name": "",
-            "image": "quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-11/forklift-operator-bundle-2-11@sha256:71caedbbd7855ee501a7cfc24f68f9e45f5f195742d60e139a4b1b29c8697ca6"
-        },
-        {
             "name": "api",
-            "image": "registry.redhat.io/migration-toolkit-virtualization/mtv-api-rhel9@sha256:2ffa6e3b690df334a9044f11e0b247794e556a4de0e16623bb32b0a3a46c9f0e"
+            "image": "registry.redhat.io/migration-toolkit-virtualization/mtv-api-rhel9@sha256:94da7b476a37e3d4c6ec6375a27b3848fb0172c54d8c8cdf8b1a594424a9aa8e"
         },
         {
             "name": "cli_download",
@@ -21690,11 +21686,11 @@
         },
         {
             "name": "controller",
-            "image": "registry.redhat.io/migration-toolkit-virtualization/mtv-controller-rhel9@sha256:a68f1a67763d5f25a8345acb3894d4c3851116f43d868151274badef5e18bd45"
+            "image": "registry.redhat.io/migration-toolkit-virtualization/mtv-controller-rhel9@sha256:13d654c3a5426f4f075534888b0ab698a0a1453f868ea533e523548cba2b1c72"
         },
         {
             "name": "must_gather",
-            "image": "registry.redhat.io/migration-toolkit-virtualization/mtv-must-gather-rhel9@sha256:93af2f4c92bfc2e15a41a7afb5532df36c80417f0041263548b92a143fffb04b"
+            "image": "registry.redhat.io/migration-toolkit-virtualization/mtv-must-gather-rhel9@sha256:2dd65fe336cf2bcbe528b7014854b00f8a979e7eb1de1dff6416e9de26496b45"
         },
         {
             "name": "openstack_populator",
@@ -21714,7 +21710,7 @@
         },
         {
             "name": "forklift-operator",
-            "image": "registry.redhat.io/migration-toolkit-virtualization/mtv-rhel9-operator@sha256:996864557bd49afdb142346908be306efba0960f18d79e5869c1c7dc4f9bd4a4"
+            "image": "registry.redhat.io/migration-toolkit-virtualization/mtv-rhel9-operator@sha256:bba408919d0f0bd69b329c09296e40ba0f6ec3396ce954356edc21400c8857d5"
         },
         {
             "name": "rhv_populator",
@@ -21734,7 +21730,11 @@
         },
         {
             "name": "vsphere_xcopy_volume_populator",
-            "image": "registry.redhat.io/migration-toolkit-virtualization/mtv-vsphere-xcopy-volume-populator-rhel9@sha256:0570e694da71463b524dc6c8835ad4bc5dd7e3907f5ca4c77d17cf8df69b34fa"
+            "image": "registry.redhat.io/migration-toolkit-virtualization/mtv-vsphere-xcopy-volume-populator-rhel9@sha256:a6c8c1906c6ac1825d0e1e3b53a268754f0ed3397d27f4dcc3095318b9008894"
+        },
+        {
+            "name": "",
+            "image": "registry.stage.redhat.io/migration-toolkit-virtualization/mtv-operator-bundle@sha256:95cdc584ab080582e22860876848c36417da94f466b9a919852287ce5f593229"
         }
     ]
 }
