@@ -97,6 +97,11 @@
                 {
                     "name": "mtv-operator.v5.0.0",
                     "skipRange": ">=0.0.0 <5.0.0"
+                },
+                {
+                    "name": "mtv-operator.v5.0.1",
+                    "replaces": "mtv-operator.v5.0.0",
+                    "skipRange": ">=0.0.0 <5.0.1"
                 }
             ],
             "name": "release-v5.0",
@@ -161,7 +166,11 @@
         },
         {
             "schema": "olm.bundle",
-            "image": "quay.io/redhat-user-workloads/rh-mtv-1-tenant/forklift-operator-2-12/forklift-operator-bundle-2-12@sha256:220f1c460e6358a54a3145546925434e2799141563d8f525543181085b284eb0"
+            "image": "registry.redhat.io/migration-toolkit-virtualization/mtv-operator-bundle@sha256:387ece4b34183c2e89e751de69917cf5d394ce2491c556cfdaa73aa7b0e74ec2"
+        },
+        {
+            "schema": "olm.bundle",
+            "image": "registry.stage.redhat.io/migration-toolkit-virtualization/mtv-operator-bundle@sha256:bd950fbbc6884bd004ebe6cf3643565a26f9045a0f4a7ccdcae5fe3250d489a2"
         }
     ]
 }
