@@ -172,6 +172,11 @@
                     "name": "mtv-operator.v2.12.11",
                     "replaces": "mtv-operator.v2.12.10",
                     "skipRange": ">=0.0.0 <2.12.11"
+                },
+                {
+                    "name": "mtv-operator.v2.12.12",
+                    "replaces": "mtv-operator.v2.12.11",
+                    "skipRange": ">=0.0.0 <2.12.12"
                 }
             ],
             "name": "release-v2.12",
@@ -264,6 +269,10 @@
         },
         {
             "schema": "olm.bundle",
+            "image": "registry.redhat.io/migration-toolkit-virtualization/mtv-operator-bundle@sha256:6b1a96debd563d5c19d357a11c675d89ee7e3dad05e6fe63e7d7dfa7ebc93a56"
+        },
+        {
+            "schema": "olm.bundle",
             "image": "registry.redhat.io/migration-toolkit-virtualization/mtv-operator-bundle@sha256:04130596c1af3403367a6eb221c2ba63c3566f797f5880a8f426a9f44f912297"
         },
         {
@@ -296,7 +305,7 @@
         },
         {
             "schema": "olm.bundle",
-            "image": "registry.redhat.io/migration-toolkit-virtualization/mtv-operator-bundle@sha256:6b1a96debd563d5c19d357a11c675d89ee7e3dad05e6fe63e7d7dfa7ebc93a56"
+            "image": "registry.redhat.io/migration-toolkit-virtualization/mtv-operator-bundle@sha256:bd950fbbc6884bd004ebe6cf3643565a26f9045a0f4a7ccdcae5fe3250d489a2"
         }
     ]
 }
