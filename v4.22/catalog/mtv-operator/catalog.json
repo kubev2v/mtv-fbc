@@ -18913,7 +18913,7 @@
     "schema": "olm.bundle",
     "name": "mtv-operator.v5.0.1",
     "package": "mtv-operator",
-    "image": "registry.stage.redhat.io/migration-toolkit-virtualization/mtv-operator-bundle@sha256:387ece4b34183c2e89e751de69917cf5d394ce2491c556cfdaa73aa7b0e74ec2",
+    "image": "registry.stage.redhat.io/migration-toolkit-virtualization/mtv-operator-bundle@sha256:b0e52332d74b93263bd9240dd0d949e7ea984c39bf95a46c075e32286a2471f5",
     "properties": [
         {
             "type": "olm.gvk",
@@ -19067,7 +19067,7 @@
                     "categories": "OpenShift Optional",
                     "certified": "true",
                     "containerImage": "registry.redhat.io/migration-toolkit-virtualization/mtv-rhel9-operator@sha256:c31990f73aaaa99b121a56804ca276936fe5c6ce70bb44d5c3c49f5c670a1e7c",
-                    "createdAt": "2026-12-15T20:02:04Z",
+                    "createdAt": "2026-12-21T09:23:37Z",
                     "description": "Facilitates migration of VM workloads to OpenShift Virtualization",
                     "features.operators.openshift.io/cnf": "false",
                     "features.operators.openshift.io/cni": "false",
@@ -19082,7 +19082,7 @@
                     "features.operators.openshift.io/token-auth-gcp": "false",
                     "operatorframework.io/initialization-resource": "{\n  \"apiVersion\": \"forklift.konveyor.io/v1beta1\",\n  \"kind\": \"ForkliftController\",\n  \"metadata\": {\n    \"name\": \"forklift-controller\",\n    \"namespace\": \"openshift-mtv\"\n  },\n  \"spec\": {\n    \"feature_ui_plugin\": \"true\",\n    \"feature_validation\": \"true\",\n    \"feature_volume_populator\": \"true\"\n  }\n}",
                     "operatorframework.io/suggested-namespace": "openshift-mtv",
-                    "operators.openshift.io/must-gather-image": "registry.redhat.io/migration-toolkit-virtualization/mtv-must-gather-rhel9@sha256:bc6dd877998f8ff6b12c200cdb60db7e5786612b0086916436150c26d6547da4",
+                    "operators.openshift.io/must-gather-image": "registry.redhat.io/migration-toolkit-virtualization/mtv-must-gather-rhel9@sha256:1da38d03b181f10db6067cbc5ab62210c753f9d0cc19dd351aa2fb56b21e2d85",
                     "operators.openshift.io/valid-subscription": "[\"OpenShift Kubernetes Engine\", \"OpenShift Container Platform\", \"OpenShift Platform Plus\"]",
                     "operators.operatorframework.io/builder": "operator-sdk-v1.36.1-ocp",
                     "operators.operatorframework.io/project_layout": "ansible.sdk.operatorframework.io/v1",
@@ -20225,7 +20225,7 @@
     "relatedImages": [
         {
             "name": "api",
-            "image": "registry.redhat.io/migration-toolkit-virtualization/mtv-api-rhel9@sha256:321973315e9a75e5eb495c38084ec70d4eafe7acf75df263c7afeb60cddab6d7"
+            "image": "registry.redhat.io/migration-toolkit-virtualization/mtv-api-rhel9@sha256:b733d610e65877b4b513100360db9373925391cff995ef4d8c6c02d427cc7c38"
         },
         {
             "name": "cli_download",
@@ -20233,11 +20233,11 @@
         },
         {
             "name": "ui_plugin",
-            "image": "registry.redhat.io/migration-toolkit-virtualization/mtv-console-plugin-rhel9@sha256:5ce5b48d438ae4feffde96d6d32ac59fc0f920fb9cee0a5be95367d2be47f89d"
+            "image": "registry.redhat.io/migration-toolkit-virtualization/mtv-console-plugin-rhel9@sha256:33748025dcf35220d5da7859bdd453f113fba1ceb17565a0d9282d2cf9827d96"
         },
         {
             "name": "controller",
-            "image": "registry.redhat.io/migration-toolkit-virtualization/mtv-controller-rhel9@sha256:1f32d942a998a9139492770691f0f8d772e7e4927972a37fe1adc89705001d1a"
+            "image": "registry.redhat.io/migration-toolkit-virtualization/mtv-controller-rhel9@sha256:0611fa1455b523d3cdb4454913784e9a320b1fdc808e983391a9018b225fa2a8"
         },
         {
             "name": "copy_appliance_template_builder",
@@ -20253,15 +20253,15 @@
         },
         {
             "name": "go_nfc",
-            "image": "registry.redhat.io/migration-toolkit-virtualization/mtv-go-nfc-rhel10@sha256:355ed6587ae8a3136786bbf0c875adb72552f8cb77d9c65543d47700ddd5061a"
+            "image": "registry.redhat.io/migration-toolkit-virtualization/mtv-go-nfc-rhel10@sha256:b08a8d579e2c90edcc90cb7585b48c5d3ff457c790446e7618f7ff54ff84c327"
         },
         {
             "name": "hyperv_provider_server",
-            "image": "registry.redhat.io/migration-toolkit-virtualization/mtv-hyperv-provider-server-rhel9@sha256:10f9cfa83957e92141c1e7caf532256549bf62eb47f22217c82a269efca5ddef"
+            "image": "registry.redhat.io/migration-toolkit-virtualization/mtv-hyperv-provider-server-rhel9@sha256:40764a57e706a731fd401897d78f07e905f717f5f02f478d4a8684e84eca10ec"
         },
         {
             "name": "must_gather",
-            "image": "registry.redhat.io/migration-toolkit-virtualization/mtv-must-gather-rhel9@sha256:bc6dd877998f8ff6b12c200cdb60db7e5786612b0086916436150c26d6547da4"
+            "image": "registry.redhat.io/migration-toolkit-virtualization/mtv-must-gather-rhel9@sha256:1da38d03b181f10db6067cbc5ab62210c753f9d0cc19dd351aa2fb56b21e2d85"
         },
         {
             "name": "nutanix_nfs_populator",
@@ -20309,7 +20309,7 @@
         },
         {
             "name": "",
-            "image": "registry.stage.redhat.io/migration-toolkit-virtualization/mtv-operator-bundle@sha256:387ece4b34183c2e89e751de69917cf5d394ce2491c556cfdaa73aa7b0e74ec2"
+            "image": "registry.stage.redhat.io/migration-toolkit-virtualization/mtv-operator-bundle@sha256:b0e52332d74b93263bd9240dd0d949e7ea984c39bf95a46c075e32286a2471f5"
         }
     ]
 }
