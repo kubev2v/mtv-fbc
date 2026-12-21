@@ -20,6 +20,11 @@
                     "name": "mtv-operator.v5.0.1",
                     "replaces": "mtv-operator.v5.0.0",
                     "skipRange": ">=0.0.0 <5.0.1"
+                },
+                {
+                    "name": "mtv-operator.v5.0.2",
+                    "replaces": "mtv-operator.v5.0.1",
+                    "skipRange": ">=0.0.0 <5.0.2"
                 }
             ],
             "name": "release-v5.0",
@@ -33,6 +38,10 @@
         {
             "schema": "olm.bundle",
             "image": "registry.redhat.io/migration-toolkit-virtualization/mtv-operator-bundle@sha256:387ece4b34183c2e89e751de69917cf5d394ce2491c556cfdaa73aa7b0e74ec2"
+        },
+        {
+            "schema": "olm.bundle",
+            "image": "registry.stage.redhat.io/migration-toolkit-virtualization/mtv-operator-bundle@sha256:4ba91db17e07ef537a2d8b6e4c6306ba98dc6497d86e7aae677da12bd7f3d8dc"
         }
     ]
 }
