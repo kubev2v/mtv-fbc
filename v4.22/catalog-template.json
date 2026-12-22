@@ -81,6 +81,11 @@
                     "name": "mtv-operator.v2.12.11",
                     "replaces": "mtv-operator.v2.12.10",
                     "skipRange": ">=0.0.0 <2.12.11"
+                },
+                {
+                    "name": "mtv-operator.v2.12.12",
+                    "replaces": "mtv-operator.v2.12.11",
+                    "skipRange": ">=0.0.0 <2.12.12"
                 }
             ],
             "name": "release-v2.12",
@@ -97,11 +102,6 @@
                     "name": "mtv-operator.v5.0.1",
                     "replaces": "mtv-operator.v5.0.0",
                     "skipRange": ">=0.0.0 <5.0.1"
-                },
-                {
-                    "name": "mtv-operator.v5.0.2",
-                    "replaces": "mtv-operator.v5.0.1",
-                    "skipRange": ">=0.0.0 <5.0.2"
                 }
             ],
             "name": "release-v5.0",
@@ -170,7 +170,7 @@
         },
         {
             "schema": "olm.bundle",
-            "image": "registry.redhat.io/migration-toolkit-virtualization/mtv-operator-bundle@sha256:4ba91db17e07ef537a2d8b6e4c6306ba98dc6497d86e7aae677da12bd7f3d8dc"
+            "image": "registry.redhat.io/migration-toolkit-virtualization/mtv-operator-bundle@sha256:94a6299a31c062c9160f2555760a5bd9bee9b830acdd92f123aeb3099d1a107b"
         }
     ]
 }
